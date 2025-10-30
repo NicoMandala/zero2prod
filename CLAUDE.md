@@ -69,6 +69,7 @@ cargo llvm-cov              # Check code coverage
 ### Current Routes
 - `GET /` - Returns "Hello World!"
 - `GET /{name}` - Returns "Hello {name}!" with dynamic path parameter
+- `GET /health_check` - Health check endpoint that returns 200 OK
 
 ### Entry Point
 - `main()` function is marked with `#[tokio::main]` macro to set up async runtime
